@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>PlanetHosting | VPS · RDP · Game Servers</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="snowflakes"></div>
+    <canvas id="particlesCanvas"></canvas>
+
+    <!-- Background Blur Overlay -->
+    <div class="bg-blur"></div>
+
+    <div class="container">
+        <header>
+            <div class="badge">🚀 PLANETHOSTING — POWERED BY BOUCHKARA & F4lc0n</div>
+            <h1 class="glow-title">🌌 <span class="gradient-text">PlanetHosting</span> 🌌</h1>
+            <p class="tagline">Click any button to see prices — Game servers · RDP · VPS</p>
+        </header>
+
+        <!-- Buttons Menu -->
+        <div class="buttons-menu">
+            <button class="menu-btn vps-btn" data-section="vps">🖥️ VPS SERVERS</button>
+            <button class="menu-btn rdp-btn" data-section="rdp">💻 RDP SERVERS (FiveM)</button>
+            <button class="menu-btn mta-btn" data-section="mta">🚗 MTA SERVERS</button>
+            <button class="menu-btn samp-btn" data-section="samp">🏎️ SA-MP SERVERS</button>
+        </div>
+
+        <!-- Price Modal (لعرض الأسعار) -->
+        <div id="priceModal" class="modal">
+            <div class="modal-content glass-modal">
+                <span class="close">&times;</span>
+                <div id="modalBody"></div>
+            </div>
+        </div>
+
+        <!-- Purchase Modal (للشراء) -->
+        <div id="purchaseModal" class="modal">
+            <div class="modal-content glass-modal purchase-modal">
+                <span class="close-purchase">&times;</span>
+                <div id="purchaseBody">
+                    <h2>🛒 Complete Your Order</h2>
+                    <form id="orderForm">
+                        <input type="text" placeholder="Your Discord Username" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <select required>
+                            <option value="">Payment Method</option>
+                            <option>💳 Credit Card</option>
+                            <option>🪙 Crypto (USDT)</option>
+                            <option>📱 Mobile Payment (D17/O)</option>
+                        </select>
+                        <button type="submit" class="submit-order">✅ Submit Order</button>
+                    </form>
+                    <p class="info-text">📌 We will contact you within 24h on Discord</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Discord Zone -->
+        <div class="discord-zone">
+            <h2>💜 JOIN OUR DISCORD FAMILY 💜</h2>
+            <div class="social-buttons">
+                <a href="https://discord.gg/gs6jAws9" target="_blank" class="social-btn discord1">
+                    🎮 BOUCHKARA Discord
+                </a>
+                <a href="https://discord.gg/JcSTcAACK" target="_blank" class="social-btn discord2">
+                    🚀 PlanetHosting Server
+                </a>
+                <a href="https://discord.com/users/therealfalcon911" target="_blank" class="social-btn discord3">
+                    🦅 F4lc0n (therealfalcon911)
+                </a>
+            </div>
+            <div class="signature">
+                ⚡ Managed by <strong>Ceo BOUCHKARA & F4lc0n</strong> ⚡
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 PlanetHosting — Fast, secure, affordable hosting</p>
+            <p>💜 All prices in TND / USD / O</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
